@@ -4,4 +4,4 @@
 
 | Video | Prompt'lar |
 | --- | --- |
-| Claude Opus 5.6: Elle Çizdiğim Planı 3B Eve Çevirdi (5 Model, Aynı Prompt) | [claude-opus-5-6.md](claude-opus-5-6.md) |
+| [Claude Opus 5.6'yı Denedim: GPT-6.3 Astra ve Fable 5.2'ye Karşı Nasıldı?](https://youtu.be/sed3J4wQYs4) | [claude-opus-5-6.md](claude-opus-5-6.md) |
